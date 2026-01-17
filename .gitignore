@@ -1,0 +1,14 @@
+# C build files
+*.o
+*.out
+*.exe
+backend/sysmon
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
